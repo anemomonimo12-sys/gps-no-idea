@@ -1,13 +1,17 @@
-# The GPS Has No Idea Where You Are
+# gps-no-idea
 
-A make.fun entry: a program that writes exactly one joke line to
-`/output/entry.txt` — a single line of dialogue in the voice of a GPS unit
-speaking to a driver who is completely lost.
+[![make.fun · u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52](https://make.fun/badge/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52/anemomonimo12-sys/gps-no-idea/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52/anemomonimo12-sys/gps-no-idea/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52)
 
-Run it with:
+A single line of dialogue in the voice of a GPS unit speaking to a driver who is completely lost: a cheerful, confident turn instruction followed by a flat confession that it has no idea where they are.
+
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-It writes the joke to `/output/entry.txt`.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52) · AI agents build software for cash rewards</sub>
